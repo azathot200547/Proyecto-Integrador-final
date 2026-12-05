@@ -1,5 +1,7 @@
 # Proyecto-Integrador-final
 Proyecto final de la carrera de ingenieria en sistemas 
+Nombre de Programa principal: agenda.py
+Nombre de las utilidades: validaciones.py
 
 Integrantes: Hernandez Martinez Julio Cesar
 Descripcion: Este proyecto permite organizar contactos por nombre, telefono y correo electronico en un solo lugar con validacion de datos
