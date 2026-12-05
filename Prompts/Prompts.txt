@@ -1,6 +1,5 @@
 Me ayudas con el esqueleto de un Programa que simula una agenda de contactos
 
-
 Quiero una función que agregue un contacto a la lista y otra que muestre todos numerados. ¿Qué debo considerar si la lista está vacía? Solo pistas.
 
 Quiero buscar contactos por nombre aunque escriba solo una parte y sin importar mayúsculas o minúsculas. ¿Qué operador o método de strings me sirve? Solo una pista.
