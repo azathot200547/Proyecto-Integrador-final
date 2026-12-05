@@ -1,0 +1,18 @@
+Me ayudas con el esqueleto de un Programa que simula una agenda de contactos
+
+
+Quiero una función que agregue un contacto a la lista y otra que muestre todos numerados. ¿Qué debo considerar si la lista está vacía? Solo pistas.
+
+Quiero buscar contactos por nombre aunque escriba solo una parte y sin importar mayúsculas o minúsculas. ¿Qué operador o método de strings me sirve? Solo una pista.
+
+Necesito validar un nombre (solo letras con acentos y ñ), un teléfono de 10 dígitos y un correo. ¿Qué módulo de Python uso y qué función de ese módulo revisa que TODO el texto coincida con un patrón? Dame pistas.
+
+"No entendí tu pista, explícamela de otra forma."
+
+Revisa este código y dime si tiene errores o cosas que mejorar.
+
+
+
+
+
+
