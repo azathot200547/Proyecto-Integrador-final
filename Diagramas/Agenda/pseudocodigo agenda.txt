@@ -1,0 +1,83 @@
+INICIO
+
+    contactos ← lista vacía
+
+    REPETIR (ciclo infinito)
+        Mostrar "===AGENDA DE CONTACTOS==="
+        Mostrar "1. Agregar contactos"
+        Mostrar "2. Buscar contacto"
+        Mostrar "3. Eliminar contacto"
+        Mostrar "4. Ver todos los contactos"
+        Mostrar "5. Salir"
+
+        Leer opcion
+        SI opcion no es un número entero ENTONCES
+            Mostrar "Debes escribir un numero"
+            VOLVER al inicio del ciclo
+        FIN SI
+
+        SEGÚN opcion HACER
+
+            CASO 1:  // Agregar contacto
+                nombre   ← pedir_nombre()
+                telefono ← pedir_telefono()      // 10 dígitos
+                correo   ← pedir_correo()
+                Crear contacto con nombre, telefono y correo
+                Agregar contacto a la lista contactos
+                Mostrar "Contacto agregado"
+
+            CASO 2:  // Buscar contacto
+                texto ← pedir_texto()
+                resultados ← lista vacía
+                PARA CADA c EN contactos HACER
+                    SI texto (minúsculas) está dentro de c.nombre (minúsculas) ENTONCES
+                        Agregar c a resultados
+                    FIN SI
+                FIN PARA
+                SI resultados no está vacía ENTONCES
+                    PARA CADA c EN resultados HACER
+                        Mostrar c
+                    FIN PARA
+                SINO
+                    Mostrar "No se encontró el texto"
+                FIN SI
+
+            CASO 3:  // Eliminar contacto
+                nombre ← pedir_texto()
+                eliminado ← FALSO
+                PARA CADA c EN contactos HACER
+                    SI c.nombre (minúsculas) = nombre (minúsculas) ENTONCES
+                        Quitar c de contactos
+                        eliminado ← VERDADERO
+                        SALIR del PARA
+                    FIN SI
+                FIN PARA
+                SI eliminado ENTONCES
+                    Mostrar "Contacto eliminado"
+                SINO
+                    Mostrar "No se encontró ese contacto"
+                FIN SI
+
+            CASO 4:  // Ver todos los contactos
+                SI contactos está vacía ENTONCES
+                    Mostrar "La agenda está vacía"
+                SINO
+                    Mostrar "--- Lista de contactos ---"
+                    i ← 1
+                    PARA CADA c EN contactos HACER
+                        Mostrar i + ". " + c
+                        i ← i + 1
+                    FIN PARA
+                FIN SI
+
+            CASO 5:  // Salir
+                Mostrar "¡Hasta luego!"
+                SALIR del ciclo
+
+            OTRO CASO:
+                Mostrar "Opción no válida (1-5)"
+
+        FIN SEGÚN
+    FIN REPETIR
+
+FIN
