@@ -80,5 +80,4 @@ def main():
             print("Opción no válida (1-5).")
 
 
-if __name__ == "__main__":
     main()
