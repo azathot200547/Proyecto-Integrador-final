@@ -1,0 +1,7 @@
+flowchart TD
+    A([Inicio pedir_nombre]) --> B[/"Leer nombre con mensaje y quitar espacios"/]
+    B --> C{"¿Solo letras y espacios, y no vacío?"}
+    C -- Sí --> D["Devolver nombre"]
+    D --> E([Fin])
+    C -- No --> F["Mostrar: Nombre inválido. Usa solo letras y espacios."]
+    F --> B

@@ -1,0 +1,7 @@
+flowchart TD
+    A([Inicio pedir_correo]) --> B[/"Leer correo con mensaje y quitar espacios"/]
+    B --> C{"¿Cumple el formato usuario@dominio.ext?"}
+    C -- Sí --> D["Devolver correo"]
+    D --> E([Fin])
+    C -- No --> F["Mostrar: Correo invalido. Ejemplo: usuario@gmail.com"]
+    F --> B

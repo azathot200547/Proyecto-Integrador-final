@@ -1,0 +1,7 @@
+flowchart TD
+    A([Inicio pedir_telefono]) --> B[/"Leer tel con mensaje y quitar espacios"/]
+    B --> C{"¿Son exactamente 10 dígitos?"}
+    C -- Sí --> D["Devolver tel"]
+    D --> E([Fin])
+    C -- No --> F["Mostrar: Teléfono inválido. Deben ser 10 dígitos."]
+    F --> B

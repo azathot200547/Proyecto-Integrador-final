@@ -1,0 +1,7 @@
+flowchart TD
+    A([Inicio pedir_texto]) --> B[/"Leer texto con mensaje y quitar espacios"/]
+    B --> C{"¿El texto no está vacío?"}
+    C -- Sí --> D["Devolver texto"]
+    D --> E([Fin])
+    C -- No --> F["Mostrar: El campo no puede estar vacio."]
+    F --> B

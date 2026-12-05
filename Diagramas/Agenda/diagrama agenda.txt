@@ -1,0 +1,43 @@
+flowchart TD
+    A([Inicio]) --> B["contactos = lista vacía"]
+    B --> C["Mostrar menú 1-5"]
+    C --> D[/"Leer opción"/]
+    D --> E{"¿Es un número entero?"}
+    E -- No --> F["Imprimir: Debes escribir un numero"]
+    E -- Sí --> G{"¿Qué opción eligió?"}
+
+    G -- "1" --> H[/"Pedir nombre, teléfono y correo (validados)"/]
+    H --> I["Crear Contacto y agregarlo a la lista"]
+    I --> J["Imprimir: Contacto agregado"]
+
+    G -- "2" --> K[/"Pedir nombre a buscar"/]
+    K --> L["buscar_contacto: coincidencias parciales"]
+    L --> M{"¿Hay resultados?"}
+    M -- Sí --> N["Mostrar cada contacto encontrado"]
+    M -- No --> O["Imprimir: No se encontró el texto"]
+
+    G -- "3" --> P[/"Pedir nombre exacto a eliminar"/]
+    P --> Q["eliminar_contacto: coincidencia exacta"]
+    Q --> R{"¿Se encontró?"}
+    R -- Sí --> S["Imprimir: Contacto eliminado"]
+    R -- No --> T["Imprimir: No se encontró ese contacto"]
+
+    G -- "4" --> U{"¿La lista está vacía?"}
+    U -- Sí --> V["Imprimir: La agenda está vacía"]
+    U -- No --> W["Mostrar lista numerada de contactos"]
+
+    G -- "5" --> X["Imprimir: ¡Hasta luego!"]
+    X --> Y([Fin])
+
+    G -- "Otro número" --> Z["Imprimir: Opción no válida 1-5"]
+
+    F --> VOLVER(("Volver al menú"))
+    J --> VOLVER
+    N --> VOLVER
+    O --> VOLVER
+    S --> VOLVER
+    T --> VOLVER
+    V --> VOLVER
+    W --> VOLVER
+    Z --> VOLVER
+    VOLVER --> C
