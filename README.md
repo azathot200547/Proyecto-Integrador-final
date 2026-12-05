@@ -20,3 +20,5 @@ Funciones:
 Declaro que he utilizado herramientas de IA para ayudarme a generar el esqueleto del programa, obtener sugerencias de mejora,
 verificar errores, adjunto los prompts en la carpeta prompts, el codigo a sido verificado y adaptado por mi cuenta.
 
+Enlace de video de explicacion aqui: 
+
